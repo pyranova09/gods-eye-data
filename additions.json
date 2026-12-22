@@ -5,7 +5,12 @@
       "text": "If you clean a vacuum cleaner, are you a vacuum cleaner?",
       "color": "yellow",
       "ts": 1797924600
+    },
+    {
+      "text": "test note delete me",
+      "color": "mint",
+      "ts": 1797926798
     }
   ],
-  "updated_at": 1797926794
+  "updated_at": 1797926798
 }
