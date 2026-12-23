@@ -1,15 +1,15 @@
 {
   "schema": "milo-valley-snapshot",
   "version": 1,
-  "snapshotVersion": 1798059597324,
+  "snapshotVersion": 1798059805623,
   "lifeEpoch": 0,
-  "publishedAt": "2026-12-23T20:59:57.324Z",
-  "publishedAtMs": 1798059597324,
+  "publishedAt": "2026-12-23T21:03:25.623Z",
+  "publishedAtMs": 1798059805623,
   "reason": "load",
   "day": 1058,
   "dayDisplay": 1059,
-  "hour": 3.979827047546269,
-  "ageYears": 17.636097102116352,
+  "hour": 11.975219047546492,
+  "ageYears": 17.641649457671907,
   "playback": {
     "speedId": "live",
     "label": "Live",
@@ -3323,7 +3323,7 @@
     "fatherAlive": true,
     "fatherDeathAge": 77,
     "fatherInspiration": 100,
-    "goalId": "stargaze",
+    "goalId": "clouds",
     "hardships": [
       {
         "day": 783,
@@ -3357,7 +3357,7 @@
       }
     ],
     "health": 100,
-    "hour": 3.979827047546269,
+    "hour": 11.975219047546492,
     "inspirationStage": 4,
     "inventory": {
       "apples": 510,
@@ -3413,7 +3413,7 @@
       1037,
       1056
     ],
-    "lastSavedAt": 1798059179173,
+    "lastSavedAt": 1798059646857,
     "memories": [
       {
         "day": 458,
@@ -3674,7 +3674,7 @@
     ],
     "miloAlive": true,
     "miloDeathAge": 91,
-    "mood": "hungry",
+    "mood": "sleepy",
     "motherAlive": true,
     "motherDeathAge": 80,
     "namedPlaces": [
@@ -3690,21 +3690,21 @@
       "The Edge of Everything"
     ],
     "needs": {
-      "comfort": 98.51376640000016,
-      "curiosity": 97.77064959999915,
-      "energy": 57.93244967638081,
-      "hunger": 14.064553447851441,
-      "social": 98.01835520000101,
-      "wonder": 90.7302594286807
+      "comfort": 98.02408959999941,
+      "curiosity": 97.03613440000005,
+      "energy": 25.144430476380357,
+      "hunger": 0,
+      "social": 85.22572800000611,
+      "wonder": 91.86001600000066
     },
     "ownerSpeedId": "live",
     "pos": {
-      "x": -10.197284251250922,
-      "z": -6.13904727162893
+      "x": 8.793693947906878,
+      "z": 26.37750993308082
     },
     "project": {
       "id": "windmill",
-      "progress": 1
+      "progress": 2
     },
     "settlementDiscovered": true,
     "settlementLastDay": 1058,
@@ -4347,7 +4347,7 @@
       "pondExpansion",
       "tunnel"
     ],
-    "thought": "Their light left before I was born. It arrived just for tonight.",
+    "thought": "Doing nothing, properly, is a skill. I'm practicing.",
     "topicsRead": [
       "storms and weather signs",
       "bees and their cities",
@@ -4360,7 +4360,7 @@
       "the moon and tides",
       "maps of the wide world"
     ],
-    "totalActivities": 8219,
+    "totalActivities": 8221,
     "tunnelRumor": true,
     "unresolvedOverlaps": [],
     "version": 1,
@@ -5648,5 +5648,5 @@
       "text": "Clear this autumn morning, and the valley went gold before anyone else was awake. I stood by the apple trees with my notebook, naming a cloud that looked like a train — smoke and all — and felt stupidly full of wonder that it was there at all.\n\nThe windmill by the garden is finally taking shape. Jonah showed me how to brace the frame, then stepped back and let me change his angle. It held. Wren came by with bread from Elena, held my hand while we looked at it, and said it would turn for sure once the sails are on.\n\nThrough my tunnel, Sella and Corin are just neighbors now, not wonders. That still amazes me.\n\nA world can get bigger without getting less like home."
     }
   ],
-  "hash": "44c5c73a319008ca705a947defe62179c26b9d0705e8ac359b7c2707593e833f"
+  "hash": "db55448a0703824aa5c099d5c09f2a4053362bcc2c718985e7f4efc8d62ab238"
 }
