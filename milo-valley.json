@@ -1,15 +1,15 @@
 {
   "schema": "milo-valley-snapshot",
   "version": 1,
-  "snapshotVersion": 1798059805623,
+  "snapshotVersion": 1798060456825,
   "lifeEpoch": 0,
-  "publishedAt": "2026-12-23T21:03:25.623Z",
-  "publishedAtMs": 1798059805623,
+  "publishedAt": "2026-12-23T21:14:16.825Z",
+  "publishedAtMs": 1798060456825,
   "reason": "load",
-  "day": 1058,
-  "dayDisplay": 1059,
-  "hour": 11.975219047546492,
-  "ageYears": 17.641649457671907,
+  "day": 1059,
+  "dayDisplay": 1060,
+  "hour": 11.927219047546506,
+  "ageYears": 17.65828279100524,
   "playback": {
     "speedId": "live",
     "label": "Live",
@@ -43,7 +43,7 @@
     "bonds": [
       {
         "a": "milo",
-        "affection": 80.8257569312731,
+        "affection": 80.71045390354801,
         "attraction": 0,
         "b": "mother",
         "chemistry": 0,
@@ -61,7 +61,7 @@
       },
       {
         "a": "milo",
-        "affection": 99.43021826680004,
+        "affection": 100,
         "attraction": 0,
         "b": "father",
         "chemistry": 0,
@@ -75,7 +75,7 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 98.78323228035028
+        "trust": 99.74073751549516
       },
       {
         "a": "milo",
@@ -94,11 +94,11 @@
         "partnerDay": 1020,
         "stageId": "dating",
         "stageSinceDay": 1020,
-        "trust": 99.9484327819768
+        "trust": 100
       },
       {
         "a": "milo",
-        "affection": 100,
+        "affection": 99.9502963579446,
         "attraction": 0,
         "b": "elena",
         "chemistry": 0,
@@ -112,11 +112,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.95893402662963
+        "trust": 99.81765755295564
       },
       {
         "a": "milo",
-        "affection": 43.65833477576378,
+        "affection": 43.68452726495567,
         "attraction": 0,
         "b": "tomas",
         "chemistry": 0,
@@ -130,11 +130,11 @@
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1047,
-        "trust": 80.97434176270868
+        "trust": 81.35698349812458
       },
       {
         "a": "milo",
-        "affection": 99.76127280124156,
+        "affection": 100,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -148,7 +148,7 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.69406899553536
+        "trust": 100
       },
       {
         "a": "milo",
@@ -171,7 +171,7 @@
       {
         "a": "mother",
         "affection": 100,
-        "attraction": 84.34870265819673,
+        "attraction": 84.69198559180877,
         "b": "father",
         "chemistry": 0.3452091560840607,
         "crushNoted": true,
@@ -184,11 +184,11 @@
         "partnerDay": 0,
         "stageId": "lifelong",
         "stageSinceDay": 1002,
-        "trust": 99.74575698716596
+        "trust": 100
       },
       {
         "a": "mother",
-        "affection": 93.24299447426066,
+        "affection": 94.1663353528218,
         "attraction": 0,
         "b": "wren",
         "chemistry": 0,
@@ -206,7 +206,7 @@
       },
       {
         "a": "mother",
-        "affection": 99.9679880715247,
+        "affection": 99.7761161192386,
         "attraction": 0,
         "b": "elena",
         "chemistry": 0,
@@ -220,12 +220,12 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 98.52350431478582
+        "trust": 99.42350431478584
       },
       {
         "a": "mother",
-        "affection": 100,
-        "attraction": 82.0487853983392,
+        "affection": 99.97157402059734,
+        "attraction": 82.41395305933045,
         "b": "tomas",
         "chemistry": 0.479300395488739,
         "crushNoted": true,
@@ -240,7 +240,7 @@
       },
       {
         "a": "mother",
-        "affection": 99.0312714200457,
+        "affection": 98.82121298529108,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -254,11 +254,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 95.44695243918336
+        "trust": 95.57670706062484
       },
       {
         "a": "mother",
-        "affection": 58.55227908567871,
+        "affection": 58.32961965718653,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -272,11 +272,11 @@
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1011,
-        "trust": 98.1488961354466
+        "trust": 98.04792778325266
       },
       {
         "a": "father",
-        "affection": 85.94569949989658,
+        "affection": 85.33826503855627,
         "attraction": 0,
         "b": "wren",
         "chemistry": 0,
@@ -290,12 +290,12 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1011,
-        "trust": 99.48561521794647
+        "trust": 98.84751046060958
       },
       {
         "a": "father",
-        "affection": 87.69429381506538,
-        "attraction": 31.52375452995981,
+        "affection": 87.85767277096664,
+        "attraction": 31.82826683182044,
         "b": "elena",
         "chemistry": 0.3765205348610878,
         "crushNoted": false,
@@ -306,11 +306,11 @@
         "partner": false,
         "stageId": "close-friends",
         "stageSinceDay": 1002,
-        "trust": 98.2
+        "trust": 98.48602367818248
       },
       {
         "a": "father",
-        "affection": 99.1447875267889,
+        "affection": 98.95620837668174,
         "attraction": 0,
         "b": "tomas",
         "chemistry": 0,
@@ -328,7 +328,7 @@
       },
       {
         "a": "father",
-        "affection": 51.639590708975184,
+        "affection": 51.63747175632833,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -342,11 +342,11 @@
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1036,
-        "trust": 85.31330204508771
+        "trust": 85.48212527962346
       },
       {
         "a": "father",
-        "affection": 99.66270119056104,
+        "affection": 99.4720503857988,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -360,11 +360,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.7639752308596
+        "trust": 100
       },
       {
         "a": "wren",
-        "affection": 66.22511156697735,
+        "affection": 66.65699578081235,
         "attraction": 0,
         "b": "elena",
         "chemistry": 0,
@@ -382,7 +382,7 @@
       },
       {
         "a": "wren",
-        "affection": 100,
+        "affection": 99.808,
         "attraction": 0,
         "b": "tomas",
         "chemistry": 0,
@@ -400,7 +400,7 @@
       },
       {
         "a": "wren",
-        "affection": 96.89574922473666,
+        "affection": 97.27072497376736,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -414,11 +414,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 95.04831467220282
+        "trust": 95.20607809261514
       },
       {
         "a": "wren",
-        "affection": 98.7728390270472,
+        "affection": 98.28346897929912,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -432,12 +432,12 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 100
+        "trust": 99.36963489098846
       },
       {
         "a": "elena",
-        "affection": 100,
-        "attraction": 100,
+        "affection": 99.808,
+        "attraction": 99.95,
         "b": "tomas",
         "chemistry": 0.7814689161777495,
         "crushNoted": true,
@@ -454,7 +454,7 @@
       },
       {
         "a": "elena",
-        "affection": 99.64339122594215,
+        "affection": 99.16455618404665,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -468,11 +468,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.11093133904691
+        "trust": 98.51902922580112
       },
       {
         "a": "elena",
-        "affection": 65.38124732577465,
+        "affection": 65.82961057731174,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -486,11 +486,11 @@
         "partner": false,
         "stageId": "good-friends",
         "stageSinceDay": 1046,
-        "trust": 99.1
+        "trust": 100
       },
       {
         "a": "tomas",
-        "affection": 83.7157695228187,
+        "affection": 84.6674980783043,
         "attraction": 0,
         "b": "bram",
         "chemistry": 0,
@@ -504,11 +504,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1015,
-        "trust": 99.93368505717068
+        "trust": 100
       },
       {
         "a": "tomas",
-        "affection": 98.00386277126768,
+        "affection": 98.19941462631026,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -522,11 +522,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.21768296994355
+        "trust": 99.45337117459152
       },
       {
         "a": "bram",
-        "affection": 99.81078129182758,
+        "affection": 100,
         "attraction": 0,
         "b": "silas",
         "chemistry": 0,
@@ -540,11 +540,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.66649976761173
+        "trust": 99.9155515675852
       },
       {
         "a": "milo",
-        "affection": 99.08027862578632,
+        "affection": 99.69827883765105,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
@@ -558,29 +558,29 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1020,
-        "trust": 98.66350309891534
+        "trust": 99.2839790032739
       },
       {
         "a": "mother",
-        "affection": 59.77364656112503,
+        "affection": 59.55284871644686,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 83.49999999999976,
+        "familiarity": 84.04999999999976,
         "highestStageIndex": 4,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1011,
-        "trust": 90.62705269944608
+        "trust": 90.63735238569916
       },
       {
         "a": "father",
-        "affection": 89.59416981885357,
+        "affection": 89.44379313957816,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
@@ -598,7 +598,7 @@
       },
       {
         "a": "wren",
-        "affection": 79.25444658358911,
+        "affection": 79.53318218280891,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
@@ -612,11 +612,11 @@
         "partner": false,
         "stageId": "trusted-confidants",
         "stageSinceDay": 1055,
-        "trust": 95.04475323421704
+        "trust": 94.39646609237612
       },
       {
         "a": "elena",
-        "affection": 60.31929147981671,
+        "affection": 60.28601431389745,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
@@ -634,7 +634,7 @@
       },
       {
         "a": "tomas",
-        "affection": 93.92593269432408,
+        "affection": 93.75822896354678,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
@@ -652,26 +652,26 @@
       },
       {
         "a": "bram",
-        "affection": 98.63811925619233,
+        "affection": 98.63410696684706,
         "attraction": 0,
         "b": "june",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 95.0499999999997,
+        "familiarity": 95.5999999999997,
         "highestStageIndex": 8,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1037,
-        "trust": 99.58345571122504
+        "trust": 99.9104724504454
       },
       {
         "a": "silas",
-        "affection": 78.3639055607759,
-        "attraction": 20.742738416655893,
+        "affection": 79.33054881984872,
+        "attraction": 21.47869868498844,
         "b": "june",
         "chemistry": 0.5421454700962642,
         "crushNoted": false,
@@ -684,11 +684,11 @@
         "partner": false,
         "stageId": "close-friends",
         "stageSinceDay": 1034,
-        "trust": 94.65913616089958
+        "trust": 95.63637800788652
       },
       {
         "a": "milo",
-        "affection": 99.37253841668368,
+        "affection": 99.82848200291396,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
@@ -702,11 +702,11 @@
         "partner": false,
         "stageId": "chosen-family",
         "stageSinceDay": 1002,
-        "trust": 99.81280179215408
+        "trust": 100
       },
       {
         "a": "mother",
-        "affection": 62.28703537875295,
+        "affection": 62.24588723723794,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
@@ -724,32 +724,32 @@
       },
       {
         "a": "father",
-        "affection": 86.06525821988673,
+        "affection": 86.6317771643141,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 75.2499999999998,
+        "familiarity": 75.7999999999998,
         "highestStageIndex": 6,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "close-friends",
         "stageSinceDay": 1046,
-        "trust": 99.98833764486852
+        "trust": 100
       },
       {
         "a": "wren",
-        "affection": 84.5613426298526,
+        "affection": 85.523420999932,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 76.89999999999979,
+        "familiarity": 77.44999999999979,
         "highestStageIndex": 6,
         "highestStageTrack": "platonic",
         "married": false,
@@ -760,43 +760,43 @@
       },
       {
         "a": "elena",
-        "affection": 86.21895156503992,
+        "affection": 86.05266513594763,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 64.24999999999986,
+        "familiarity": 64.79999999999986,
         "highestStageIndex": 5,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "good-friends",
         "stageSinceDay": 1033,
-        "trust": 93.68619431616344
+        "trust": 93.29774556133871
       },
       {
         "a": "tomas",
-        "affection": 75.96323564984182,
+        "affection": 76.68986424088756,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 73.04999999999981,
+        "familiarity": 73.59999999999981,
         "highestStageIndex": 6,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "close-friends",
         "stageSinceDay": 1048,
-        "trust": 83.42732805686032
+        "trust": 83.62487750322425
       },
       {
         "a": "bram",
-        "affection": 84.39547025653455,
+        "affection": 84.26588837550841,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
@@ -814,79 +814,79 @@
       },
       {
         "a": "silas",
-        "affection": 84.35920913724786,
+        "affection": 84.55529239750093,
         "attraction": 0,
         "b": "ash",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 83.49999999999976,
+        "familiarity": 84.04999999999976,
         "highestStageIndex": 7,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "trusted-confidants",
         "stageSinceDay": 1052,
-        "trust": 89.49587461304507
+        "trust": 89.86836025204073
       },
       {
         "a": "june",
-        "affection": 54.29139686712372,
-        "attraction": 0,
+        "affection": 54.76866873066365,
+        "attraction": 0.031972499507993524,
         "b": "ash",
         "chemistry": 0.05764429604001347,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 88.44999999999973,
+        "familiarity": 88.99999999999973,
         "highestStageIndex": 4,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1047,
-        "trust": 63.35242690035172
+        "trust": 63.422531195996505
       },
       {
         "a": "milo",
-        "affection": 80.7630302657578,
+        "affection": 80.7874729000423,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 57.59999999999992,
-        "highestStageIndex": 4,
+        "familiarity": 58.14999999999992,
+        "highestStageIndex": 5,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
-        "stageId": "friends",
-        "stageSinceDay": 1038,
-        "trust": 81.07128410498996
+        "stageId": "good-friends",
+        "stageSinceDay": 1059,
+        "trust": 81.26117731338192
       },
       {
         "a": "mother",
-        "affection": 56.984136949186386,
+        "affection": 57.68579640798754,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 26.85000000000002,
+        "familiarity": 27.40000000000002,
         "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1038,
-        "trust": 59.31685278693805
+        "trust": 59.26081265240008
       },
       {
         "a": "father",
-        "affection": 52.77973825158873,
+        "affection": 52.776619298582375,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
@@ -904,7 +904,7 @@
       },
       {
         "a": "wren",
-        "affection": 59.54532630508822,
+        "affection": 59.515144999867864,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
@@ -922,25 +922,7 @@
       },
       {
         "a": "elena",
-        "affection": 59.30385906569108,
-        "attraction": 0,
-        "b": "finn",
-        "chemistry": 0,
-        "crushNoted": false,
-        "exMarried": false,
-        "exPartner": false,
-        "familiarity": 26.300000000000026,
-        "highestStageIndex": 2,
-        "highestStageTrack": "platonic",
-        "married": false,
-        "partner": false,
-        "stageId": "getting-familiar",
-        "stageSinceDay": 1034,
-        "trust": 58.506024415172234
-      },
-      {
-        "a": "tomas",
-        "affection": 55.16868976851702,
+        "affection": 59.658548142904486,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
@@ -953,30 +935,48 @@
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
-        "stageSinceDay": 1030,
-        "trust": 62.207327863721105
+        "stageSinceDay": 1034,
+        "trust": 58.92302484556993
       },
       {
-        "a": "bram",
-        "affection": 60.53253037944762,
+        "a": "tomas",
+        "affection": 54.61893764255345,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 29.05000000000002,
+        "familiarity": 27.400000000000023,
+        "highestStageIndex": 2,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "getting-familiar",
+        "stageSinceDay": 1030,
+        "trust": 61.81324257060133
+      },
+      {
+        "a": "bram",
+        "affection": 60.15684793711035,
+        "attraction": 0,
+        "b": "finn",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 29.60000000000002,
         "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1039,
-        "trust": 69.83296946572648
+        "trust": 69.63964922762425
       },
       {
         "a": "silas",
-        "affection": 67.34288916759347,
+        "affection": 67.28151761092309,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
@@ -994,61 +994,61 @@
       },
       {
         "a": "june",
-        "affection": 63.76802402878435,
-        "attraction": 19.81463072036262,
+        "affection": 63.573140778796066,
+        "attraction": 20.435538960627593,
         "b": "finn",
         "chemistry": 0.7451071437056176,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 35.65000000000001,
+        "familiarity": 36.20000000000001,
         "highestStageIndex": 3,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1055,
-        "trust": 71.88095139140752
+        "trust": 71.63848658028397
       },
       {
         "a": "ash",
-        "affection": 61.67317656122598,
+        "affection": 61.51116811991188,
         "attraction": 0,
         "b": "finn",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 31.250000000000032,
+        "familiarity": 31.800000000000033,
         "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1021,
-        "trust": 64.88953244124505
+        "trust": 64.8523359096736
       },
       {
         "a": "milo",
-        "affection": 64.123563245081,
+        "affection": 64.237992180579,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 37.75,
+        "familiarity": 38.3,
         "highestStageIndex": 3,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1053,
-        "trust": 67.20658348705152
+        "trust": 67.090336303859
       },
       {
         "a": "mother",
-        "affection": 52.51324517548457,
+        "affection": 52.51119219478263,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
@@ -1066,43 +1066,43 @@
       },
       {
         "a": "father",
-        "affection": 55.82162253110909,
+        "affection": 56.131042869307635,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 19.70000000000001,
+        "familiarity": 20.25000000000001,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1020,
-        "trust": 60.73932242395449
+        "trust": 61.089386353441505
       },
       {
         "a": "wren",
-        "affection": 51.73711985420781,
+        "affection": 51.38811988521713,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 24.650000000000013,
+        "familiarity": 25.200000000000017,
         "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1052,
-        "trust": 59.32089463210384
+        "trust": 59.125542446627264
       },
       {
         "a": "elena",
-        "affection": 55.79054219127091,
+        "affection": 55.77538002250583,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
@@ -1116,29 +1116,29 @@
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1020,
-        "trust": 62.387605756387096
+        "trust": 61.4876057563871
       },
       {
         "a": "tomas",
-        "affection": 51.31473239080364,
+        "affection": 50.8942677338546,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 21.900000000000013,
-        "highestStageIndex": 1,
+        "familiarity": 22.450000000000017,
+        "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
-        "stageId": "acquaintances",
-        "stageSinceDay": 1020,
-        "trust": 60.84749339566286
+        "stageId": "getting-familiar",
+        "stageSinceDay": 1059,
+        "trust": 60.68354053280874
       },
       {
         "a": "bram",
-        "affection": 52.347313727995235,
+        "affection": 52.34592447308326,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
@@ -1156,43 +1156,43 @@
       },
       {
         "a": "silas",
-        "affection": 61.23743353141371,
-        "attraction": 26.054173018260027,
+        "affection": 62.269882182130466,
+        "attraction": 27.076326762656183,
         "b": "clara",
         "chemistry": 0.7738427384183744,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 21.35000000000001,
+        "familiarity": 21.90000000000001,
         "highestStageIndex": 1,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1020,
-        "trust": 61.58859812921164
+        "trust": 62.15296816708293
       },
       {
         "a": "june",
-        "affection": 62.78466358435207,
+        "affection": 62.60992569421285,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 24.650000000000013,
+        "familiarity": 25.200000000000017,
         "highestStageIndex": 2,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "getting-familiar",
         "stageSinceDay": 1051,
-        "trust": 62.25991623678896
+        "trust": 62.11558339782152
       },
       {
         "a": "ash",
-        "affection": 50.347984884944744,
+        "affection": 50.35459294540497,
         "attraction": 0,
         "b": "clara",
         "chemistry": 0,
@@ -1210,8 +1210,8 @@
       },
       {
         "a": "finn",
-        "affection": 59.13831498862204,
-        "attraction": 19.163130319259817,
+        "affection": 59.10976172866756,
+        "attraction": 19.113130319259817,
         "b": "clara",
         "chemistry": 0.34351968603152805,
         "crushNoted": false,
@@ -1224,83 +1224,83 @@
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1020,
-        "trust": 54.49408790324497
+        "trust": 55.394087903244966
       },
       {
         "a": "milo",
-        "affection": 56.53821597964383,
+        "affection": 58.13700287531476,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 16.6,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 56.006834073888136
+        "trust": 57.03195894918032
       },
       {
         "a": "milo",
-        "affection": 51.03702225101544,
+        "affection": 51.96012973739198,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 15.5,
+        "familiarity": 18.45,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 53.36306434864458
+        "trust": 54.28677722631208
       },
       {
         "a": "mother",
-        "affection": 56.5052469131637,
+        "affection": 57.14241508583609,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 12.55,
+        "familiarity": 13.1,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 57.122140833515665
+        "trust": 57.78498509600571
       },
       {
         "a": "mother",
-        "affection": 47.52507693035064,
+        "affection": 46.95342924078463,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 14.2,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 57.67166577130275
+        "trust": 57.3496316880416
       },
       {
         "a": "father",
-        "affection": 50.90263525420525,
+        "affection": 50.90702471318843,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
@@ -1318,7 +1318,7 @@
       },
       {
         "a": "father",
-        "affection": 57.4641541296563,
+        "affection": 57.442297513137675,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
@@ -1336,79 +1336,79 @@
       },
       {
         "a": "wren",
-        "affection": 56.22800238440069,
+        "affection": 56.52075933182868,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 14.2,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 61.85247688714135
+        "trust": 61.92992935919761
       },
       {
         "a": "wren",
-        "affection": 54.36558875328467,
+        "affection": 54.91399717098639,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.1,
+        "familiarity": 13.65,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 61.891828466367905
+        "trust": 62.19585522249527
       },
       {
         "a": "elena",
-        "affection": 58.43776524202678,
+        "affection": 58.47853304015252,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 14.2,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 62.07685433331133
+        "trust": 62.146985127861626
       },
       {
         "a": "elena",
-        "affection": 47.38398498385844,
+        "affection": 48.215040656250686,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 14.2,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 57.63699517386686
+        "trust": 58.36709275166131
       },
       {
         "a": "tomas",
-        "affection": 52.44597869004448,
+        "affection": 52.4441947752843,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
@@ -1426,25 +1426,25 @@
       },
       {
         "a": "tomas",
-        "affection": 53.53848445922376,
+        "affection": 53.8288538993919,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 12.55,
+        "familiarity": 13.1,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 53.51241045419499
+        "trust": 53.64678223627899
       },
       {
         "a": "bram",
-        "affection": 55.620502260411726,
+        "affection": 55.60602025137008,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
@@ -1462,26 +1462,26 @@
       },
       {
         "a": "bram",
-        "affection": 52.52287677892838,
+        "affection": 52.23097039074991,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.65,
+        "familiarity": 14.2,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 59.28410238839406
+        "trust": 59.26380929826386
       },
       {
         "a": "silas",
-        "affection": 50.441850643651954,
-        "attraction": 18.09336632802019,
+        "affection": 50.44808324107735,
+        "attraction": 18.043366328020188,
         "b": "sella",
         "chemistry": -0.008065469698142202,
         "crushNoted": false,
@@ -1498,25 +1498,25 @@
       },
       {
         "a": "silas",
-        "affection": 52.8580721930309,
+        "affection": 53.69576528890867,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.1,
+        "familiarity": 13.65,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 60.593774412766095
+        "trust": 61.40535825027804
       },
       {
         "a": "june",
-        "affection": 54.81452128849923,
+        "affection": 54.80326320334523,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
@@ -1534,8 +1534,8 @@
       },
       {
         "a": "june",
-        "affection": 53.605421246857915,
-        "attraction": 16.95924380095095,
+        "affection": 53.598999561870485,
+        "attraction": 16.90924380095095,
         "b": "corin",
         "chemistry": 0.12617172912424435,
         "crushNoted": false,
@@ -1552,25 +1552,25 @@
       },
       {
         "a": "ash",
-        "affection": 51.37408244733851,
-        "attraction": 10.887989806202514,
+        "affection": 51.534802476002966,
+        "attraction": 11.651482860593072,
         "b": "sella",
         "chemistry": 0.776327865905408,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 13.1,
+        "familiarity": 13.65,
         "highestStageIndex": 1,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 55.185794300273166
+        "trust": 55.14929414607228
       },
       {
         "a": "ash",
-        "affection": 53.933725676593035,
+        "affection": 53.92599077388666,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
@@ -1588,8 +1588,8 @@
       },
       {
         "a": "finn",
-        "affection": 50.46757138536802,
-        "attraction": 10.768708666085889,
+        "affection": 50.47370109982655,
+        "attraction": 10.718708666085888,
         "b": "sella",
         "chemistry": 0.20686169229988027,
         "crushNoted": false,
@@ -1606,7 +1606,7 @@
       },
       {
         "a": "finn",
-        "affection": 49.80475889396726,
+        "affection": 49.813539858391394,
         "attraction": 0,
         "b": "corin",
         "chemistry": 0,
@@ -1624,26 +1624,26 @@
       },
       {
         "a": "clara",
-        "affection": 56.65461159120768,
+        "affection": 56.2879132157889,
         "attraction": 0,
         "b": "sella",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 14.2,
+        "familiarity": 14.75,
         "highestStageIndex": 1,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "acquaintances",
         "stageSinceDay": 1053,
-        "trust": 55.451329296250826
+        "trust": 55.00267547633033
       },
       {
         "a": "clara",
-        "affection": 48.36292198626413,
-        "attraction": 19.79373592926531,
+        "affection": 48.377470298319075,
+        "attraction": 19.74373592926531,
         "b": "corin",
         "chemistry": 0.7622263666670769,
         "crushNoted": false,
@@ -1660,8 +1660,8 @@
       },
       {
         "a": "sella",
-        "affection": 50.573003671632954,
-        "attraction": 20.95262396134249,
+        "affection": 50.578711656946425,
+        "attraction": 20.90262396134249,
         "b": "corin",
         "chemistry": 0.8104697786970065,
         "crushNoted": false,
@@ -1678,8 +1678,8 @@
       },
       {
         "a": "hollis",
-        "affection": 57.649241862250776,
-        "attraction": 16.23855077025897,
+        "affection": 57.62664489480177,
+        "attraction": 16.18855077025897,
         "b": "marta",
         "chemistry": 0.23759357544733212,
         "crushNoted": false,
@@ -1696,7 +1696,7 @@
       },
       {
         "a": "hollis",
-        "affection": 57.238903194146154,
+        "affection": 57.21794758136957,
         "attraction": 0,
         "b": "petra",
         "chemistry": 0,
@@ -1714,43 +1714,43 @@
       },
       {
         "a": "hollis",
-        "affection": 66.41791786445596,
+        "affection": 66.44138157142618,
         "attraction": 0,
         "b": "rowan",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 60.68771262597293,
+        "familiarity": 61.237712625972925,
         "highestStageIndex": 4,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1055,
-        "trust": 60.860263454809775
+        "trust": 61.255991194273335
       },
       {
         "a": "hollis",
-        "affection": 67.04341757301849,
-        "attraction": 15.101425028309317,
+        "affection": 67.9075546812223,
+        "attraction": 15.88586155832571,
         "b": "alma",
         "chemistry": 0.6110394761350003,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 59.034938367642454,
+        "familiarity": 59.58493836764245,
         "highestStageIndex": 5,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "good-friends",
         "stageSinceDay": 1057,
-        "trust": 72.19930991339736
+        "trust": 73.12681049615307
       },
       {
         "a": "hollis",
-        "affection": 65.71555773938076,
+        "affection": 65.66069550842323,
         "attraction": 0,
         "b": "nico",
         "chemistry": 0,
@@ -1768,97 +1768,97 @@
       },
       {
         "a": "marta",
-        "affection": 63.93085872552678,
+        "affection": 63.4204251089631,
         "attraction": 0,
         "b": "petra",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 66.62977642882615,
+        "familiarity": 67.17977642882614,
         "highestStageIndex": 5,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
-        "stageId": "good-friends",
-        "stageSinceDay": 1057,
-        "trust": 63.23673709985149
+        "stageId": "friends",
+        "stageSinceDay": 1059,
+        "trust": 62.77002770181932
       },
       {
         "a": "marta",
-        "affection": 67.30241251673104,
-        "attraction": 15.267431609669154,
+        "affection": 67.58171489852843,
+        "attraction": 15.846770919880672,
         "b": "rowan",
         "chemistry": 0.5852596484106967,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 41.40056865168735,
+        "familiarity": 41.95056865168735,
         "highestStageIndex": 3,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1055,
-        "trust": 58.566363895805615
+        "trust": 58.94339632374248
       },
       {
         "a": "marta",
-        "affection": 60.21180397279747,
+        "affection": 60.029700335489586,
         "attraction": 0,
         "b": "alma",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 48.09870017077773,
+        "familiarity": 48.64870017077773,
         "highestStageIndex": 4,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1055,
-        "trust": 63.18080990689155
+        "trust": 62.845606128836046
       },
       {
         "a": "marta",
-        "affection": 64.63216502448545,
+        "affection": 64.8330010741763,
         "attraction": 0,
         "b": "nico",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 49.228509150538585,
+        "familiarity": 49.77850915053858,
         "highestStageIndex": 4,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friends",
         "stageSinceDay": 1055,
-        "trust": 66.6896809049109
+        "trust": 66.71864325043838
       },
       {
         "a": "petra",
-        "affection": 69.16398002571134,
-        "attraction": 12.754033932915076,
+        "affection": 69.41933628190615,
+        "attraction": 13.1495024934031,
         "b": "rowan",
         "chemistry": 0.4316188553300684,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 39.22424134742468,
+        "familiarity": 39.77424134742468,
         "highestStageIndex": 3,
         "highestStageTrack": "romantic",
         "married": false,
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1055,
-        "trust": 59.46500198978931
+        "trust": 59.974349193905944
       },
       {
         "a": "petra",
-        "affection": 63.92642571779064,
+        "affection": 63.87872001491948,
         "attraction": 0,
         "b": "alma",
         "chemistry": 0,
@@ -1876,7 +1876,7 @@
       },
       {
         "a": "petra",
-        "affection": 62.93017800204419,
+        "affection": 62.88645729003601,
         "attraction": 0,
         "b": "nico",
         "chemistry": 0,
@@ -1894,25 +1894,25 @@
       },
       {
         "a": "rowan",
-        "affection": 66.1110391001115,
+        "affection": 66.58578272257841,
         "attraction": 0,
         "b": "alma",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 72.53796713137999,
+        "familiarity": 73.08796713137998,
         "highestStageIndex": 5,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "good-friends",
         "stageSinceDay": 1055,
-        "trust": 73.43949617431312
+        "trust": 73.46053074893727
       },
       {
         "a": "rowan",
-        "affection": 69.80454728696145,
+        "affection": 69.73332909781361,
         "attraction": 0,
         "b": "nico",
         "chemistry": 0,
@@ -1930,21 +1930,525 @@
       },
       {
         "a": "alma",
-        "affection": 62.59203626385414,
+        "affection": 62.36636272794091,
         "attraction": 0,
         "b": "nico",
         "chemistry": 0,
         "crushNoted": false,
         "exMarried": false,
         "exPartner": false,
-        "familiarity": 42.006359156873074,
+        "familiarity": 42.55635915687307,
         "highestStageIndex": 3,
         "highestStageTrack": "platonic",
         "married": false,
         "partner": false,
         "stageId": "friendly",
         "stageSinceDay": 1055,
-        "trust": 71.46046299546863
+        "trust": 71.12062337815108
+      },
+      {
+        "a": "milo",
+        "affection": 55.192077003382146,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 59.0521527947858
+      },
+      {
+        "a": "mother",
+        "affection": 46.28804958786443,
+        "attraction": 14.907951936405151,
+        "b": "hollis",
+        "chemistry": 0.7307375343958846,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "romantic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 55.843120047822595
+      },
+      {
+        "a": "father",
+        "affection": 54.27632020991668,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 61.35242014704272
+      },
+      {
+        "a": "wren",
+        "affection": 54.467588754273955,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 62.60133492024615
+      },
+      {
+        "a": "elena",
+        "affection": 47.98978710626066,
+        "attraction": 12.257193093001842,
+        "b": "hollis",
+        "chemistry": 0.709472945126239,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "romantic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 58.8785316334106
+      },
+      {
+        "a": "tomas",
+        "affection": 56.416632979076354,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 55.86470078025013
+      },
+      {
+        "a": "bram",
+        "affection": 54.45591943387687,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 56.919819224160165
+      },
+      {
+        "a": "silas",
+        "affection": 51.05544369570911,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 56.43433906883001
+      },
+      {
+        "a": "june",
+        "affection": 46.97595356333628,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 53.60368038807064
+      },
+      {
+        "a": "ash",
+        "affection": 46.56092966441065,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 58.57341746063903
+      },
+      {
+        "a": "finn",
+        "affection": 47.892394395656886,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12.55,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 53.55355690882914
+      },
+      {
+        "a": "clara",
+        "affection": 47.033772072128954,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 59.60610644938424
+      },
+      {
+        "a": "sella",
+        "affection": 51.647237930558624,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12.55,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 58.01896010304242
+      },
+      {
+        "a": "corin",
+        "affection": 57.600438248995694,
+        "attraction": 0,
+        "b": "hollis",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1058,
+        "trust": 61.821524762082845
+      },
+      {
+        "a": "milo",
+        "affection": 56.601256226189435,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 59.60090240975842
+      },
+      {
+        "a": "mother",
+        "affection": 53.891114527359605,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 61.67241140315309
+      },
+      {
+        "a": "father",
+        "affection": 46.85871372837573,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 53.5684325620532
+      },
+      {
+        "a": "wren",
+        "affection": 54.71541336271912,
+        "attraction": 19.368825904093683,
+        "b": "nico",
+        "chemistry": 0.46236889898395167,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "romantic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 53.66435971157625
+      },
+      {
+        "a": "elena",
+        "affection": 48.10215484537184,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 59.938220880459994
+      },
+      {
+        "a": "tomas",
+        "affection": 49.64519829303026,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 57.95365812536329
+      },
+      {
+        "a": "bram",
+        "affection": 48.742257522419095,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 57.97811195999384
+      },
+      {
+        "a": "silas",
+        "affection": 56.58421554043889,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 56.52333960682154
+      },
+      {
+        "a": "june",
+        "affection": 56.96075189858675,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 55.40902377385646
+      },
+      {
+        "a": "ash",
+        "affection": 54.97155617363751,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 60.916257007513195
+      },
+      {
+        "a": "finn",
+        "affection": 54.40474375709891,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 61.68477942282334
+      },
+      {
+        "a": "clara",
+        "affection": 46.15915478114039,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 61.51251053251326
+      },
+      {
+        "a": "sella",
+        "affection": 52.21340315975249,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 53.56413393095136
+      },
+      {
+        "a": "corin",
+        "affection": 49.32330968603492,
+        "attraction": 0,
+        "b": "nico",
+        "chemistry": 0,
+        "crushNoted": false,
+        "exMarried": false,
+        "exPartner": false,
+        "familiarity": 12,
+        "highestStageIndex": 1,
+        "highestStageTrack": "platonic",
+        "married": false,
+        "partner": false,
+        "stageId": "acquaintances",
+        "stageSinceDay": 1059,
+        "trust": 57.57818644447252
       }
     ],
     "characters": [
@@ -1997,10 +2501,10 @@
         "name": "Wren",
         "palette": 0,
         "relationship": {
-          "affection": 99.82,
+          "affection": 100,
           "familiarity": 100,
           "partner": true,
-          "trust": 99.82258748363088
+          "trust": 100
         },
         "role": "The neighbor girl, Milo's age",
         "soul": {
@@ -2102,10 +2606,10 @@
         "name": "Elena",
         "palette": 1,
         "relationship": {
-          "affection": 99.82,
+          "affection": 99.9502963579446,
           "familiarity": 100,
           "partner": false,
-          "trust": 99.83305722454976
+          "trust": 99.81765755295564
         },
         "role": "Wren's mother, the neighbor",
         "soul": {
@@ -2174,10 +2678,10 @@
         "name": "Tomas",
         "palette": 2,
         "relationship": {
-          "affection": 43.70370143666072,
+          "affection": 43.68452726495567,
           "familiarity": 100,
           "partner": false,
-          "trust": 80.90541873742055
+          "trust": 81.35698349812458
         },
         "role": "Wren's father, the neighbor",
         "soul": {
@@ -2277,10 +2781,10 @@
         "name": "Bram",
         "palette": 3,
         "relationship": {
-          "affection": 99.5822277100366,
+          "affection": 100,
           "familiarity": 100,
           "partner": false,
-          "trust": 99.56898678854876
+          "trust": 100
         },
         "role": "The old storyteller",
         "soul": {
@@ -2380,10 +2884,10 @@
         "name": "Silas",
         "palette": 4,
         "relationship": {
-          "affection": 99.82,
+          "affection": 100,
           "familiarity": 100,
           "partner": false,
-          "trust": 99.874
+          "trust": 100
         },
         "role": "Milo's cousin",
         "soul": {
@@ -2461,10 +2965,10 @@
         "name": "June",
         "palette": 8,
         "relationship": {
-          "affection": 98.9039575112832,
+          "affection": 99.69827883765105,
           "familiarity": 100,
           "partner": false,
-          "trust": 98.5415125896186
+          "trust": 99.2839790032739
         },
         "role": "Bram's granddaughter",
         "soul": {
@@ -2542,10 +3046,10 @@
         "name": "Ash",
         "palette": 5,
         "relationship": {
-          "affection": 99.19504826301694,
+          "affection": 99.82848200291396,
           "familiarity": 100,
           "partner": false,
-          "trust": 99.68736338677762
+          "trust": 100
         },
         "role": "The shepherd",
         "soul": {
@@ -2622,10 +3126,10 @@
         "name": "Finn",
         "palette": 10,
         "relationship": {
-          "affection": 80.65997814469478,
-          "familiarity": 57.59999999999992,
+          "affection": 80.7874729000423,
+          "familiarity": 58.14999999999992,
           "partner": false,
-          "trust": 81.00207025267498
+          "trust": 81.26117731338192
         },
         "role": "a traveler from beyond the mountain",
         "routine": "walking the pass and carrying news",
@@ -2696,10 +3200,10 @@
         "name": "Clara",
         "palette": 9,
         "relationship": {
-          "affection": 64.08706899210068,
-          "familiarity": 37.75,
+          "affection": 64.237992180579,
+          "familiarity": 38.3,
           "partner": false,
-          "trust": 67.17896373659036
+          "trust": 67.090336303859
         },
         "role": "Ash's sister, a shepherd and healer",
         "soul": {
@@ -2775,10 +3279,10 @@
         "name": "Sella",
         "palette": 11,
         "relationship": {
-          "affection": 56.53206311572526,
-          "familiarity": 13.65,
+          "affection": 58.13700287531476,
+          "familiarity": 16.6,
           "partner": false,
-          "trust": 56.01281357166647
+          "trust": 57.03195894918032
         },
         "role": "a miller's daughter from the settlement",
         "routine": "working the mill and arguing about bread",
@@ -2856,10 +3360,10 @@
         "name": "Corin",
         "palette": 12,
         "relationship": {
-          "affection": 51.05287416201138,
-          "familiarity": 15.5,
+          "affection": 51.96012973739198,
+          "familiarity": 18.45,
           "partner": false,
-          "trust": 53.37697515559864
+          "trust": 54.28677722631208
         },
         "role": "a stonemason from the settlement",
         "routine": "dressing stone by the forge",
@@ -2911,6 +3415,171 @@
           "wound": "a wall he built young failed; nobody died, he never forgot"
         },
         "workplace": "settlementForge"
+      },
+      {
+        "ageOffset": 28,
+        "alive": true,
+        "beliefs": [
+          "Grain in, flour out, neighbors fed: a life you can measure.",
+          "The world is real and mostly fair to people who maintain their equipment."
+        ],
+        "deathAge": 89,
+        "home": {
+          "x": -71,
+          "z": -62
+        },
+        "homeSide": "settlement",
+        "id": "hollis",
+        "introducedAtAge": 17.633333333333333,
+        "memories": [
+          "Day 811: The fields gave well this year.",
+          "Day 879: Harvest work, long days, full stores.",
+          "Day 890: Market day: cheese arguments, good trade, everyone fed.",
+          "Day 934: The fields gave well this year.",
+          "Day 969: An ordinary day beyond the mountain, which is to say a good one.",
+          "Day 1051: The fields gave well this year.",
+          "Day 1057: Hollis helped bring in the fields before the weather turned.",
+          "Day 1058: Hollis helped bring in the fields before the weather turned."
+        ],
+        "name": "Hollis",
+        "palette": 13,
+        "relationship": {
+          "affection": 55.192077003382146,
+          "familiarity": 12,
+          "partner": false,
+          "trust": 59.0521527947858
+        },
+        "role": "the miller, Sella's father",
+        "routine": "running the mill",
+        "soul": {
+          "contradictions": [
+            "grumbles constantly, would give away his last sack",
+            "distrusts change, raised a daughter who is made of it"
+          ],
+          "coreDrives": [
+            "keep the mill turning",
+            "feed the settlement",
+            "see Sella choose well"
+          ],
+          "craft": 92,
+          "curiosity": 72,
+          "daring": 54,
+          "devotion": 74,
+          "essence": "A miller who has run the settlement's wheel for thirty years and believes in this life the way he believes in water finding its level. His daughter is his pride and his worry in equal measure.",
+          "fears": [
+            "a dry year",
+            "the mill race silting up",
+            "Sella leaving for good"
+          ],
+          "gift": "can hear a problem in any machine before it breaks",
+          "humor": 68,
+          "intelligence": 81,
+          "kindness": 85,
+          "loves": [
+            "the wheel's rhythm",
+            "a full granary",
+            "Sella laughing"
+          ],
+          "name": "Hollis",
+          "obsession": "the mill race, and whether it can be deepened before winter",
+          "patience": 78,
+          "quirks": [
+            "listens to the millstones the way doctors listen to chests",
+            "keeps a tally of every sack since he was twelve"
+          ],
+          "role": "the miller, Sella's father",
+          "solitude": 43,
+          "speech": "Short, flour-dusted sentences. Praise sounds like a grunt that means everything.",
+          "stubbornness": 70,
+          "temperament": "Gruff, fair, quietly sentimental about machinery and Sella.",
+          "values": [
+            "maintenance is morality",
+            "the world is real — keep it running"
+          ],
+          "wonder": 62,
+          "wound": "his wife died young; the mill and Sella are what he built out of that"
+        },
+        "workplace": "settlementMill"
+      },
+      {
+        "ageOffset": -2,
+        "alive": true,
+        "beliefs": [
+          "Goats know things.",
+          "The world is real and full of places adults won't let you climb yet."
+        ],
+        "deathAge": 95,
+        "home": {
+          "x": -76,
+          "z": -52
+        },
+        "homeSide": "settlement",
+        "id": "nico",
+        "introducedAtAge": 17.65,
+        "memories": [
+          "Day 849: Work, weather, neighbors. The usual real life.",
+          "Day 903: Work, weather, neighbors. The usual real life.",
+          "Day 993: Harvest work, long days, full stores.",
+          "Day 1012: Snow on the pass. The settlement turns inward and eats preserves."
+        ],
+        "name": "Nico",
+        "palette": 18,
+        "relationship": {
+          "affection": 56.601256226189435,
+          "familiarity": 12,
+          "partner": false,
+          "trust": 59.60090240975842
+        },
+        "role": "a settlement goatherd",
+        "routine": "herding goats and avoiding arithmetic",
+        "soul": {
+          "contradictions": [
+            "fearless climber, terrified of the mill wheel",
+            "wants to leave, would fight anyone who insulted the settlement"
+          ],
+          "coreDrives": [
+            "see through the tunnel",
+            "keep the goats out of Marta's garden",
+            "be taken seriously"
+          ],
+          "craft": 63,
+          "curiosity": 91,
+          "daring": 91,
+          "devotion": 76,
+          "essence": "A goatherd kid from the settlement who believes in this life completely and at full volume. The tunnel, to Nico, is the best thing that has ever happened to anyone.",
+          "fears": [
+            "being left out of the tunnel story",
+            "Alma's arithmetic"
+          ],
+          "gift": "can find anything lost in the settlement within the hour",
+          "humor": 84,
+          "intelligence": 72,
+          "kindness": 78,
+          "loves": [
+            "goats, especially the worst one",
+            "climbing anything",
+            "market day"
+          ],
+          "name": "Nico",
+          "obsession": "the tunnel, and being the first kid through it both ways",
+          "patience": 60,
+          "quirks": [
+            "names goats after settlement elders",
+            "keeps a map of shortcuts adults don't know"
+          ],
+          "role": "a settlement goatherd",
+          "solitude": 46,
+          "speech": "Fast, bargaining, full of goat news.",
+          "stubbornness": 59,
+          "temperament": "Bold, funny, loyal, allergic to sitting still.",
+          "values": [
+            "loyalty",
+            "the world is real — run through it"
+          ],
+          "wonder": 93,
+          "wound": "his mother works the far fields; he is raised by the whole lane"
+        },
+        "workplace": "settlementFields"
       }
     ],
     "creations": [
@@ -2925,7 +3594,7 @@
       "gardenMaze",
       "telescopeMount"
     ],
-    "day": 1058,
+    "day": 1059,
     "envChanges": [
       {
         "day": 185,
@@ -3323,7 +3992,7 @@
     "fatherAlive": true,
     "fatherDeathAge": 77,
     "fatherInspiration": 100,
-    "goalId": "clouds",
+    "goalId": "settlementMarket",
     "hardships": [
       {
         "day": 783,
@@ -3357,7 +4026,7 @@
       }
     ],
     "health": 100,
-    "hour": 11.975219047546492,
+    "hour": 11.927219047546506,
     "inspirationStage": 4,
     "inventory": {
       "apples": 510,
@@ -3413,16 +4082,8 @@
       1037,
       1056
     ],
-    "lastSavedAt": 1798059646857,
+    "lastSavedAt": 1798060353485,
     "memories": [
-      {
-        "day": 458,
-        "text": "Father's example took deeper root."
-      },
-      {
-        "day": 459,
-        "text": "Created a kite of sticks and cloth."
-      },
       {
         "day": 480,
         "text": "Turned 8."
@@ -3654,6 +4315,14 @@
       {
         "day": 1053,
         "text": "Broke through the mountain. The settlement is real, and now it is neighbors."
+      },
+      {
+        "day": 1058,
+        "text": "Met Hollis beyond the mountain."
+      },
+      {
+        "day": 1059,
+        "text": "Met Nico beyond the mountain."
       }
     ],
     "milestonesFired": [
@@ -3690,109 +4359,25 @@
       "The Edge of Everything"
     ],
     "needs": {
-      "comfort": 98.02408959999941,
-      "curiosity": 97.03613440000005,
-      "energy": 25.144430476380357,
+      "comfort": 98.08341760000005,
+      "curiosity": 97.12512639999967,
+      "energy": 0,
       "hunger": 0,
-      "social": 85.22572800000611,
-      "wonder": 91.86001600000066
+      "social": 97.4445568000003,
+      "wonder": 95.35427200000001
     },
     "ownerSpeedId": "live",
     "pos": {
-      "x": 8.793693947906878,
-      "z": 26.37750993308082
+      "x": -5.960790765197703,
+      "z": 4.972339807828532
     },
     "project": {
       "id": "windmill",
       "progress": 2
     },
     "settlementDiscovered": true,
-    "settlementLastDay": 1058,
+    "settlementLastDay": 1059,
     "settlementResidents": [
-      {
-        "ageOffset": 28,
-        "alive": true,
-        "beliefs": [
-          "Grain in, flour out, neighbors fed: a life you can measure.",
-          "The world is real and mostly fair to people who maintain their equipment."
-        ],
-        "deathAge": 89,
-        "home": {
-          "x": -71,
-          "z": -62
-        },
-        "homeSide": "settlement",
-        "id": "hollis",
-        "introducedAtAge": 13.2,
-        "memories": [
-          "Day 811: The fields gave well this year.",
-          "Day 879: Harvest work, long days, full stores.",
-          "Day 890: Market day: cheese arguments, good trade, everyone fed.",
-          "Day 934: The fields gave well this year.",
-          "Day 969: An ordinary day beyond the mountain, which is to say a good one.",
-          "Day 1051: The fields gave well this year.",
-          "Day 1057: Hollis helped bring in the fields before the weather turned.",
-          "Day 1058: Hollis helped bring in the fields before the weather turned."
-        ],
-        "name": "Hollis",
-        "palette": 13,
-        "relationship": {
-          "affection": 50,
-          "familiarity": 20,
-          "trust": 55
-        },
-        "role": "the miller, Sella's father",
-        "routine": "running the mill",
-        "soul": {
-          "contradictions": [
-            "grumbles constantly, would give away his last sack",
-            "distrusts change, raised a daughter who is made of it"
-          ],
-          "coreDrives": [
-            "keep the mill turning",
-            "feed the settlement",
-            "see Sella choose well"
-          ],
-          "craft": 92,
-          "curiosity": 72,
-          "daring": 54,
-          "devotion": 74,
-          "essence": "A miller who has run the settlement's wheel for thirty years and believes in this life the way he believes in water finding its level. His daughter is his pride and his worry in equal measure.",
-          "fears": [
-            "a dry year",
-            "the mill race silting up",
-            "Sella leaving for good"
-          ],
-          "gift": "can hear a problem in any machine before it breaks",
-          "humor": 68,
-          "intelligence": 81,
-          "kindness": 85,
-          "loves": [
-            "the wheel's rhythm",
-            "a full granary",
-            "Sella laughing"
-          ],
-          "name": "Hollis",
-          "obsession": "the mill race, and whether it can be deepened before winter",
-          "patience": 78,
-          "quirks": [
-            "listens to the millstones the way doctors listen to chests",
-            "keeps a tally of every sack since he was twelve"
-          ],
-          "role": "the miller, Sella's father",
-          "solitude": 43,
-          "speech": "Short, flour-dusted sentences. Praise sounds like a grunt that means everything.",
-          "stubbornness": 70,
-          "temperament": "Gruff, fair, quietly sentimental about machinery and Sella.",
-          "values": [
-            "maintenance is morality",
-            "the world is real — keep it running"
-          ],
-          "wonder": 62,
-          "wound": "his wife died young; the mill and Sella are what he built out of that"
-        },
-        "workplace": "settlementMill"
-      },
       {
         "ageOffset": 24,
         "alive": true,
@@ -4111,85 +4696,6 @@
           "wound": "a husband who died on the pass; she writes him into the ledger every year"
         },
         "workplace": "settlementSchool"
-      },
-      {
-        "ageOffset": -2,
-        "alive": true,
-        "beliefs": [
-          "Goats know things.",
-          "The world is real and full of places adults won't let you climb yet."
-        ],
-        "deathAge": 95,
-        "home": {
-          "x": -76,
-          "z": -52
-        },
-        "homeSide": "settlement",
-        "id": "nico",
-        "introducedAtAge": 13.2,
-        "memories": [
-          "Day 849: Work, weather, neighbors. The usual real life.",
-          "Day 903: Work, weather, neighbors. The usual real life.",
-          "Day 993: Harvest work, long days, full stores.",
-          "Day 1012: Snow on the pass. The settlement turns inward and eats preserves."
-        ],
-        "name": "Nico",
-        "palette": 18,
-        "relationship": {
-          "affection": 50,
-          "familiarity": 20,
-          "trust": 55
-        },
-        "role": "a settlement goatherd",
-        "routine": "herding goats and avoiding arithmetic",
-        "soul": {
-          "contradictions": [
-            "fearless climber, terrified of the mill wheel",
-            "wants to leave, would fight anyone who insulted the settlement"
-          ],
-          "coreDrives": [
-            "see through the tunnel",
-            "keep the goats out of Marta's garden",
-            "be taken seriously"
-          ],
-          "craft": 63,
-          "curiosity": 91,
-          "daring": 91,
-          "devotion": 76,
-          "essence": "A goatherd kid from the settlement who believes in this life completely and at full volume. The tunnel, to Nico, is the best thing that has ever happened to anyone.",
-          "fears": [
-            "being left out of the tunnel story",
-            "Alma's arithmetic"
-          ],
-          "gift": "can find anything lost in the settlement within the hour",
-          "humor": 84,
-          "intelligence": 72,
-          "kindness": 78,
-          "loves": [
-            "goats, especially the worst one",
-            "climbing anything",
-            "market day"
-          ],
-          "name": "Nico",
-          "obsession": "the tunnel, and being the first kid through it both ways",
-          "patience": 60,
-          "quirks": [
-            "names goats after settlement elders",
-            "keeps a map of shortcuts adults don't know"
-          ],
-          "role": "a settlement goatherd",
-          "solitude": 46,
-          "speech": "Fast, bargaining, full of goat news.",
-          "stubbornness": 59,
-          "temperament": "Bold, funny, loyal, allergic to sitting still.",
-          "values": [
-            "loyalty",
-            "the world is real — run through it"
-          ],
-          "wonder": 93,
-          "wound": "his mother works the far fields; he is raised by the whole lane"
-        },
-        "workplace": "settlementFields"
       }
     ],
     "souls": {
@@ -4347,7 +4853,7 @@
       "pondExpansion",
       "tunnel"
     ],
-    "thought": "Doing nothing, properly, is a skill. I'm practicing.",
+    "thought": "Two valleys, one tunnel. I dug the road between them and it still surprises me.",
     "topicsRead": [
       "storms and weather signs",
       "bees and their cities",
@@ -4360,7 +4866,7 @@
       "the moon and tides",
       "maps of the wide world"
     ],
-    "totalActivities": 8221,
+    "totalActivities": 8233,
     "tunnelRumor": true,
     "unresolvedOverlaps": [],
     "version": 1,
@@ -5374,6 +5880,20 @@
       "id": 144,
       "kind": "decision",
       "text": "Milo decided, entirely on his own, to build a windmill by the garden."
+    },
+    {
+      "day": 1058,
+      "hour": 15,
+      "id": 145,
+      "kind": "arrival",
+      "text": "At the mill beyond the mountain Milo met Hollis, Sella's father, flour to the elbows and the wheel turning behind him. He shook Milo's hand like a man inspecting timber, then nodded once. 'So you're the tunnel,' he said. 'Sella talks. Sit down, you're eating with us.'"
+    },
+    {
+      "day": 1059,
+      "hour": 5,
+      "id": 146,
+      "kind": "arrival",
+      "text": "A boy with a stick and three goats intercepted Milo on the settlement lane. 'You're the tunnel,' Nico announced, like Milo was a landmark. 'Show me. I'll trade you a goat. Not a good goat. A goat.'"
     }
   ],
   "journal": [
@@ -5648,5 +6168,5 @@
       "text": "Clear this autumn morning, and the valley went gold before anyone else was awake. I stood by the apple trees with my notebook, naming a cloud that looked like a train — smoke and all — and felt stupidly full of wonder that it was there at all.\n\nThe windmill by the garden is finally taking shape. Jonah showed me how to brace the frame, then stepped back and let me change his angle. It held. Wren came by with bread from Elena, held my hand while we looked at it, and said it would turn for sure once the sails are on.\n\nThrough my tunnel, Sella and Corin are just neighbors now, not wonders. That still amazes me.\n\nA world can get bigger without getting less like home."
     }
   ],
-  "hash": "db55448a0703824aa5c099d5c09f2a4053362bcc2c718985e7f4efc8d62ab238"
+  "hash": "7f58c97d6595e1dd212c1c0736df02cd234ae849c13229c5c41b8d6cf3323f5a"
 }
