@@ -1,10 +1,10 @@
 {
   "schema": "milo-valley-snapshot",
   "version": 1,
-  "snapshotVersion": 1798093202722,
+  "snapshotVersion": 1798139738609,
   "lifeEpoch": 0,
-  "publishedAt": "2026-12-24T06:20:02.722Z",
-  "publishedAtMs": 1798093202722,
+  "publishedAt": "2026-12-24T19:15:38.609Z",
+  "publishedAtMs": 1798139738609,
   "reason": "load",
   "day": 2306,
   "dayDisplay": 2307,
@@ -6609,7 +6609,7 @@
     "fatherAlive": true,
     "fatherDeathAge": 77,
     "fatherInspiration": 100,
-    "goalId": "meal",
+    "goalId": "nap",
     "hardships": [
       {
         "day": 783,
@@ -6777,7 +6777,7 @@
       2097
     ],
     "lastPartnerTimeDay": 2306,
-    "lastSavedAt": 1798093198392,
+    "lastSavedAt": 1798139731689,
     "memories": [
       {
         "day": 1452,
@@ -7233,7 +7233,7 @@
       "orchard",
       "sharedHouse"
     ],
-    "thought": "Mother's cooking could fix almost anything.",
+    "thought": "(leaf-shadows moving like slow water)",
     "topicsRead": [
       "storms and weather signs",
       "bees and their cities",
@@ -10966,5 +10966,5 @@
       "text": "Snow came before dawn and kept coming, softening the path to the pond, the orchard branches, and the roof of the shared house. I did the chores half asleep, wood in, water carried, Noa's mittens found twice, and Wren laughed and told me mastery looked a lot like yawning. She was right. This is the life we chose, routine by routine, and I am content in it even with Clara's question and Sella's honesty still settling between us all. Nothing hidden feels better than easy. Mother sent soup, and Father mended the gate latch without being asked. By evening the hill had vanished white. A sleepy man still notices when the kettle sings."
     }
   ],
-  "hash": "2b253b614d31d8c524d77242306f4d191fc1f63a50890e13fc9b793e081a2d48"
+  "hash": "45ce1ff40ed51ac9c1e504e932e7227163929a60134b400bbd58a06a2c3a8905"
 }
